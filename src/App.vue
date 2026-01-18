@@ -252,7 +252,7 @@ onMounted(async () => {
   <div class="app-container">
     <header class="toolbar">
       <div class="logo">
-        <span class="app-name">Material Notepad</span>
+        <span class="app-name">Text Open</span>
         <span v-if="currentFilePath" class="file-info">
            — {{ currentFilePath.split(/[\\/]/).pop() }}
         </span>

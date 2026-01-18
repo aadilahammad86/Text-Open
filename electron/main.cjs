@@ -31,7 +31,8 @@ function createWindow() {
         },
         // Modern look
         backgroundColor: '#1e1e1e',
-        titleBarStyle: 'hiddenInset'
+        titleBarStyle: 'hiddenInset',
+        icon: path.join(__dirname, process.env.VITE_DEV_SERVER_URL ? '../public/icon.png' : '../dist/icon.png')
     })
 
     // Development vs Production
